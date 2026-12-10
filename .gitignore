@@ -1,0 +1,4 @@
+# Keep internal/team templates and docs out of public git commits
+template-models.json
+template-settings.json
+GenAI-mil-README.md

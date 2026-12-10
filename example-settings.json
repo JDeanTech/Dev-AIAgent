@@ -1,0 +1,14 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "custom-provider",
+  "defaultModel": "example-model-id",
+  "defaultTools": [
+    "read",
+    "bash",
+    "powershell",
+    "edit",
+    "write"
+  ],
+  "defaultProjectTrust": "ask",
+  "enableInstallTelemetry": false
+}
